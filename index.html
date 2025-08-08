@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CareerGuidance - Empower Your Career</title>
+
+  <!-- Fonts + Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #333;
+      background: #f9f9f9;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 2rem;
+      background: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+
+    .logo span {
+      color: #0077cc;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-links li a {
+      font-weight: 500;
+      color: #333;
+    }
+
+    .nav-links li a:hover {
+      color: #0077cc;
+    }
+
+    .search-container input {
+      padding: 6px 12px;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+    }
+
+    /* Hero */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1531497865146-65e36f2d48e2?fit=crop&w=1350&q=80') no-repeat center center/cover;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+    }
+
+    /* Image Section */
+    .career-image-section {
+      background-color: #ffffff;
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+
+    .image-wrapper img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.08);
+    }
+
+    /* Sections */
+    .section {
+      padding: 3rem 2rem;
+      background: #fff;
+      text-align: center;
+    }
+
+    .section h2 {
+      color: #0077cc;
+      margin-bottom: 1rem;
+    }
+
+    .section p {
+      max-width: 700px;
+      margin: 0 auto 2rem;
+    }
+
+    .section a {
+      display: inline-block;
+      background: #0077cc;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 25px;
+      font-weight: 500;
+    }
+
+    .section a:hover {
+      background: #005fa3;
+    }
+
+    /* Trusted */
+    .trusted {
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    .trusted .brands {
+      margin-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+    }
+
+    .trusted .brands span {
+      font-weight: 600;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+
+      .search-container input {
+        width: 100%;
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Career<span>Guidance</span></div>
+    <ul class="nav-links">
+      <li><a href="#resume">Resume Help</a></li>
+      <li><a href="#ai">AI Test</a></li>
+      <li><a href="#jobs">Job Search</a></li>
+      <li><a href="#careers">Careers</a></li>
+      <li><a href="#advice">Advice</a></li>
+      <li class="search-container">
+        <input type="text" placeholder="Search careers..." />
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <h1>Career Choices</h1>
+    <p>Let AI guide your education and job decisions with confidence.</p>
+  </header>
+
+  <!-- Career Image -->
+  <section class="career-image-section">
+    <div class="image-wrapper">
+      <img src="career-steps.jpg" alt="Career Steps">
+    </div>
+  </section>
+
+  <!-- Resume Help Section -->
+  <section class="section" id="resume">
+    <h2>Build Your Resume</h2>
+    <p>Create a job-ready resume using free templates and expert tips.</p>
+    <a href="https://www.resume.com/" target="_blank">Go to Resume Builder</a>
+  </section>
+
+  <!-- AI Test Section -->
+  <section class="section" id="ai">
+    <h2>AI Career Path Test</h2>
+    <p>Take a smart test to discover your ideal career path powered by AI insights.</p>
+    <a href="https://www.careerexplorer.com/" target="_blank">Take the AI Test</a>
+  </section>
+
+  <!-- Job Search Section -->
+  <section class="section" id="jobs">
+    <h2>Find Jobs</h2>
+    <p>Browse job opportunities based on your skills and preferred career path.</p>
+    <a href="https://www.indeed.com/" target="_blank">Search Jobs</a>
+  </section>
+
+  <!-- Careers Section -->
+  <section class="section" id="careers">
+    <h2>Explore Career Options</h2>
+    <p>Learn about career paths, required skills, salaries, and future trends.</p>
+    <a href="https://www.mynextmove.org/" target="_blank">Explore Careers</a>
+  </section>
+
+  <!-- Advice Section -->
+  <section class="section" id="advice">
+    <h2>Career Advice</h2>
+    <p>Get expert-written articles to boost your confidence and make informed decisions.</p>
+    <a href="https://www.thebalancecareers.com/" target="_blank">Get Career Advice</a>
+  </section>
+
+  <!-- Trusted By -->
+  <section class="trusted">
+    <p>As featured in:</p>
+    <div class="brands">
+      <span>Forbes</span>
+      <span>TechCrunch</span>
+      <span>CareerDaily</span>
+      <span>Business Weekly</span>
+      <span>HR World</span>
+    </div>
+  </section>
+
+  <!-- JS to disable Enter key on search -->
+  <script>
+    document.querySelector('.search-container input').addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+      }
+    });
+  </script>
+
+</body>
+</html>
+    
